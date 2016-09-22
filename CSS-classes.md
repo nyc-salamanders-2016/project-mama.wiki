@@ -8,9 +8,9 @@ http://getbootstrap.com/components/
 ## Rules
 glyphicon glyphicon-book
 
-`<button type="button" class="btn btn-default btn-lg">`
-  `<span class="glyphicon glyphicon-star" aria-hidden="true"></span> Star`
-`</button>`
+    <button type="button" class="btn btn-default btn-lg">
+      <span class="glyphicon glyphicon-star" aria-hidden="true"></span> Star
+    </button>
 
 glyphicon glyphicon-sunglasses
 
@@ -48,15 +48,15 @@ p quite big
 
 contextual on how they voted?
 
-`<ul class="list-group">`
-  `<li class="list-group-item list-group-item-success">Dapibus ac facilisis in</li>`
-  `<li class="list-group-item list-group-item-info">Cras sit amet nibh libero</li>`
-  `<li class="list-group-item list-group-item-warning">Porta ac consectetur ac</li>`
-  `<li class="list-group-item list-group-item-danger">Vestibulum at eros</li>`
-`</ul>`
-`<div class="list-group">`
-  `<a href="#" class="list-group-item list-group-item-success">Dapibus ac facilisis in</a>`
-  `<a href="#" class="list-group-item list-group-item-info">Cras sit amet nibh libero</a>`
-  `<a href="#" class="list-group-item list-group-item-warning">Porta ac consectetur ac</a>`
-  `<a href="#" class="list-group-item list-group-item-danger">Vestibulum at eros</a>`
-`</div>`
+<ul class="list-group">
+  <li class="list-group-item list-group-item-success">Dapibus ac facilisis in</li>
+  <li class="list-group-item list-group-item-info">Cras sit amet nibh libero</li>
+  <li class="list-group-item list-group-item-warning">Porta ac consectetur ac</li>
+  <li class="list-group-item list-group-item-danger">Vestibulum at eros</li>
+</ul>
+<div class="list-group">
+  <a href="#" class="list-group-item list-group-item-success">Dapibus ac facilisis in</a>
+  <a href="#" class="list-group-item list-group-item-info">Cras sit amet nibh libero</a>
+  <a href="#" class="list-group-item list-group-item-warning">Porta ac consectetur ac</a>
+  <a href="#" class="list-group-item list-group-item-danger">Vestibulum at eros</a>
+</div>
