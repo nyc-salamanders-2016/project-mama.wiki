@@ -6,19 +6,19 @@ Welcome to the project-mama wiki!
 * devops - anders
 * timekeeper - Matt
 
-**day2**
+**Friday**
 * scrum- melissa
 * git - anders
 * devops - matt
 * timekeeper - adam
 
-**day3**
+**Saturday**
 * scrum- anders
 * git - matt
 * devops - adam
 * timekeeper - melissa
 
-**day4**
+**Sunday**
 * scrum - matt
 * git - adam
 * devops - melissa
