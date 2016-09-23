@@ -25,6 +25,13 @@ reset game glyph
 
 ## Buttons
 
+Done
+
+        <div className="btn-group">
+          <button type="button" className="btn btn-success">OK</button>
+        </div>
+
+
 accept
 reject
 
