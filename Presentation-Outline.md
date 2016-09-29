@@ -1,15 +1,26 @@
 Presentation:
 
+Melissa: Run the laptop.
+Angel & Logan: Crowd participants. 
+-Two on one screen, two on their phone and two from the crowd.
+
 -Hello/What our app provides(30 secs.): An opportunity for a group of friends to easily enjoy a board game through their mobile phone. Based off of the game Resistance.
 -Visuals: Have the main page running in the background until we go into live demo. 
  
--Team Intro(1 min): We love board games, sci-fi/pop culture and characters, so we created a mobile first game that combines all of the above. (Possibly have each member share what aspect they love about coding when going through the technologies used.)
+-Team Intro(1 min): Adam: Have you ever wondered if the people you were sharing the train with were secretly robots?? 
+We wanted to make a game that you could play anywhere with your phone.
 
--Story(5 min): Go from conception to product shipment, talking about the highs/lows, what we’ve learned and what steps were taken to help us break through road blocks. 
--Follow a story arc: A challenge, conflict & conclusion
--Group Flow: Checked in at least three times a day discussing progress, what features were a priority
+-Story(5 min):
+Anders: Talk about the technologies that we used to create the game. 
+We wanted to build a game because we enjoyed the logic. We like to play a game at lunch and decided to make a clone. We found it frustrating to deal with cards and tokens so we made the experience much easier to manage. 
+
+What we have learned:
+That games are really complicated to make.
+We beta tested during lunch and found out how it worked.
+Add the link to heroku.
 
 -The App(3 min): Discuss the theme of the game, basic rules including the abilities of the special characters.
+
 Showing the app:
 -Random person will be chosen to pick a quest. 
 -They’re given an amount of people that can go on a quest and can pick the people they want to quest. 
@@ -21,7 +32,4 @@ Showing the app:
 -Questions(2-4 min): Potential Questions: 
 -Hardest part of building a game? 
 -What was the planning process when putting it together?Technologies Used: React-Rails, Bootstrap, Google Fonts, Heroku for hosting.
-
  
-
-
