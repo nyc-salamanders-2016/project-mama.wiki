@@ -1,35 +1,25 @@
-Presentation:
+Intro (Adam): Have you ever wondered if anyone you share the train with were secretly robots? If you’re familiar with the game Mafia, Bot or Not is the perfect game for you to sharpen your Robot hunting skills. 
+Here at DBC, a lot of us enjoy playing board games and we wanted to create something that simplified but still enhanced the player experience. 
 
-Melissa: Run the laptop.
-Angel & Logan: Crowd participants. 
--Two on one screen, two on their phone and two from the crowd.
+The premise of the game is that someone will be randomly selected to pick a team for a mission. They have to choose wisely for if there is a robot is on a mission, they could make he mission fail. 
 
--Hello/What our app provides(30 secs.): An opportunity for a group of friends to easily enjoy a board game through their mobile phone. Based off of the game Resistance.
--Visuals: Have the main page running in the background until we go into live demo. 
- 
--Team Intro(1 min): Adam: Have you ever wondered if the people you were sharing the train with were secretly robots?? 
-We wanted to make a game that you could play anywhere with your phone.
+Starting(Melissa):
+-This is our main page where you could create a game and game code or you could join a game with a code provided by someone who started a game. You can play with 5-10 players on any device. 
 
--Story(5 min):
-Anders: Talk about the technologies that we used to create the game. 
-We wanted to build a game because we enjoyed the logic. We like to play a game at lunch and decided to make a clone. We found it frustrating to deal with cards and tokens so we made the experience much easier to manage. 
+*Run two missions, passing one and failing one. 
 
-What we have learned:
-That games are really complicated to make.
-We beta tested during lunch and found out how it worked.
-Add the link to heroku.
+Failing a mission(Matt):
+Explain the flow of the game starting from the ‘create mission’ button. 
+-Create Mission will take you a screen where you’ll be able to pick people to take on a mission.
+-The number of people you can take on a mission will be determined by the round you’re in.
+-After submission of the proposed mission, everyone will be able to approve or reject the mission.
+-Once everyone has voted, you’ll be taken to a screen that will show the results.
+-Those you were picked to go on a mission will be taken to a screen where they’ll be able to Succeed or Fail a mission. Others will be taken to a waiting screen. 
+-Once those on the mission have voted, the results will display and show whether Humans or Robots won.
 
--The App(3 min): Discuss the theme of the game, basic rules including the abilities of the special characters.
-
-Showing the app:
--Random person will be chosen to pick a quest. 
--They’re given an amount of people that can go on a quest and can pick the people they want to quest. 
--Everyone gets to vote on if that quest is approved. If rejects are more than or equal to the amount of approves, the 		quest is failed. Another random person is chosen to pick a quest.  
--People not on quest are taken to a waiting screen. People on quest are taken to a screen to succeed/fail quest.
--Good people on a quest have to succeed it while Evil people have the option to succeed or fail the quest. 
--Everyone is taken to a quest results page. After interval, everyone will be taken to a waiting screen while another person 	chooses who goes on the next quest.  
-	
--Questions(2-4 min): Potential Questions: 
--Hardest part of building a game? 
--What was the planning process when putting it together?Technologies Used: React-Rails, Bootstrap, Google Fonts, Heroku for hosting.
- 
+Succeeding a mission(Anders):
+*While going through a mission that will succeed*
+-The technologies that we used were Rails to manage our database and React and Bootstrap for our front end. 
+-We also created our own router because of the way that the game is set up. 
+-Talk about challenges and things we learned?
+-
