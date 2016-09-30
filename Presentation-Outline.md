@@ -1,9 +1,15 @@
-Intro (Adam): Have you ever wondered if anyone you share the train with were secretly robots? If you’re familiar with the game Mafia, Bot or Not is the perfect game for you to sharpen your Robot hunting skills. 
+Intro (Adam):
+
+introduced
+Have you ever wondered if anyone you share the train with were secretly robots? If you’re familiar with the game Mafia, Bot or Not is the perfect game for you to sharpen your Robot hunting skills. 
 Here at DBC, a lot of us enjoy playing board games and we wanted to create something that simplified but still enhanced the player experience. 
+
+
 
 The premise of the game is that someone will be randomly selected to pick a team for a mission. They have to choose wisely for if there is a robot is on a mission, they could make he mission fail. 
 
-Starting(Melissa):
+**Hand over to Melissa**
+
 -This is our main page where you could create a game and game code or you could join a game with a code provided by someone who started a game. You can play with 5-10 players on any device. 
 
 *Run two missions, passing one and failing one. 
@@ -17,22 +23,28 @@ Explain the flow of the game starting from the ‘create mission’ button.
 -Those you were picked to go on a mission will be taken to a screen where they’ll be able to Succeed or Fail a mission. Others will be taken to a waiting screen. 
 -Once those on the mission have voted, the results will display and show whether Humans or Robots won.
 
+
+**Handover to Anders**
 Succeeding a mission(Anders):
 *While going through a mission that will succeed*
+
 
 
 So this is a single page app that we built using Ruby on Rails as back-end with a JavaScript front-end using Facebook's React with some sprinkles of Twitter Bootstrap on the top.
 
 With the mandatory tech stack description out of the way, let me highlight three things:
 
-1 A game like this requires that all players have the latest information at any given time.
+1 A game like this requires that all players have the latest information at any given time. You don't want to have to hit the refresh button every 5 seconds to get the latest information.
 
-In order to that we ended up using the SetInterval from JavaScript Web APIs to ask the server for the latest information at given intervals.
+In order to solve this we ended up using the SetInterval from JavaScript Web APIs to ask the server for the latest information at given intervals.
 
-2 But as we have seen, we also need to give users different information at any given time. 
+2 But as we have seen, we also need to give users different information at any given time. If you are The Terminator you can see who the other robots are, but you cannot see who Sarah Connor is.
 
-The game logic is deceptively simple, yet we built our own router in Javascript with React components going 9 levels down to play a single mission.
+To accomplish that we effectively built our own router in Javascript with React components going 9 levels down to play a single mission.
 
-3 
+3 Finally, we realised that there are quite a few things that can go wrong when the game is played by actual human beings, and not robots like Matt and Melissa here. Big thanks to all the play testers in the Salamander cohort.
 
-Thanks to all the playtesters
+Games can 
+
+
+
