@@ -23,12 +23,9 @@ Explain the flow of the game starting from the ‘create mission’ button.
 -Those you were picked to go on a mission will be taken to a screen where they’ll be able to Succeed or Fail a mission. Others will be taken to a waiting screen. 
 -Once those on the mission have voted, the results will display and show whether Humans or Robots won.
 
-
-**Handover to Anders**
-Succeeding a mission(Anders):
 *While going through a mission that will succeed*
 
-
+**Handover to Anders**
 
 So this is a single page app that we built using Ruby on Rails as back-end with a JavaScript front-end using Facebook's React with some sprinkles of Twitter Bootstrap on the top.
 
@@ -38,13 +35,14 @@ With the mandatory tech stack description out of the way, let me highlight three
 
 In order to solve this we ended up using the SetInterval from JavaScript Web APIs to ask the server for the latest information at given intervals.
 
-2 But as we have seen, we also need to give users different information at any given time. If you are The Terminator you can see who the other robots are, but you cannot see who Sarah Connor is.
+2 This is a game about withheld information and hidden loyalty. It's about lying to your friends. We therefore need to give users different information. If you are The Terminator you can see who the other robots are, but you cannot see who Sarah Connor is.
 
-To accomplish that we effectively built our own router in Javascript with React components going 9 levels down to play a single mission.
+To accomplish that we effectively built our own router in Javascript with React components going 9 levels down, just to play a single mission.
 
-3 Finally, we realised that there are quite a few things that can go wrong when the game is played by actual human beings, and not robots like Matt and Melissa here. Big thanks to all the play testers in the Salamander cohort.
+3 Finally, it turns out quite a few things that can go wrong when the game is played by actual human beings, and not robots like Matt and Melissa here. So a big thanks to all the play testers in the Salamander cohort.
 
-Games can 
+On that note, we'd like to invite y'all over to Bot Or Not. Discover the joys of lying to friends as well.
 
+Game Over.
 
 
