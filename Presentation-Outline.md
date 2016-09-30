@@ -19,7 +19,20 @@ Explain the flow of the game starting from the ‘create mission’ button.
 
 Succeeding a mission(Anders):
 *While going through a mission that will succeed*
--The technologies that we used were Rails to manage our database and React and Bootstrap for our front end. 
--We also created our own router because of the way that the game is set up. 
--Talk about challenges and things we learned?
--
+
+
+So this is a single page app that we built using Ruby on Rails as back-end with a JavaScript front-end using Facebook's React with some sprinkles of Twitter Bootstrap on the top.
+
+With the mandatory tech stack description out of the way, let me highlight three things:
+
+1 A game like this requires that all players have the latest information at any given time.
+
+In order to that we ended up using the SetInterval from JavaScript Web APIs to ask the server for the latest information at given intervals.
+
+2 But as we have seen, we also need to give users different information at any given time. 
+
+The game logic is deceptively simple, yet we built our own router in Javascript with React components going 9 levels down to play a single mission.
+
+3 
+
+Thanks to all the playtesters
